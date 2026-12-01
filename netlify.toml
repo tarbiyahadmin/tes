@@ -1,0 +1,12 @@
+# Next.js 15 App Router — OpenNext via @netlify/plugin-nextjs.
+# Site base: repository root (do not set base/package directory to studio/).
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
