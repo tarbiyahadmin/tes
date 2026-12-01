@@ -1,0 +1,26 @@
+{
+  "pageCount": 45,
+  "excludedPages": [
+    "practice-page",
+    "academystaffapplication",
+    "academy-staffresources"
+  ],
+  "missingLinks": [
+    "https://tarbiyah.ca/author/admin/",
+    "https://tarbiyah.ca/k-prep-admission/",
+    "https://tarbiyah.ca/policies-procedures"
+  ],
+  "formCount": 22,
+  "unavailableForms": [
+    {
+      "page": "tarbiyah-summer-camp-registration",
+      "url": "https://pci.jotform.com/form/260427703582255",
+      "message": "This form is currently unavailable! The camp is at full capacity."
+    },
+    {
+      "page": "open-house-registration",
+      "url": "https://www.jotform.com/form/261674302209251",
+      "message": "This form is currently unavailable!"
+    }
+  ]
+}

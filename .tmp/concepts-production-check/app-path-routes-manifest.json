@@ -1,8 +1,0 @@
-{
-  "/robots.txt/route": "/robots.txt",
-  "/sitemap.xml/route": "/sitemap.xml",
-  "/page": "/",
-  "/[...slug]/page": "/[...slug]",
-  "/concepts/[concept]/page": "/concepts/[concept]",
-  "/_not-found/page": "/_not-found"
-}

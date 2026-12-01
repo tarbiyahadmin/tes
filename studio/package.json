@@ -1,15 +1,18 @@
 {
-  "name": "tarbiyah-academy-studio",
+  "name": "tarbiyah-elementary-studio",
   "private": true,
   "version": "1.0.0",
   "main": "package.json",
   "license": "UNLICENSED",
   "scripts": {
-    "dev": "sanity dev",
-    "start": "sanity start",
-    "build": "sanity build",
-    "deploy": "sanity deploy",
-    "deploy-graphql": "sanity graphql deploy"
+    "dev": "node ../scripts/studio.mjs dev",
+    "start": "node ../scripts/studio.mjs start",
+    "build": "node ../scripts/studio.mjs build",
+    "deploy": "node ../scripts/studio.mjs deploy",
+    "schema:extract": "node ../scripts/studio.mjs schema extract",
+    "schema:deploy": "node ../scripts/studio.mjs schema deploy",
+    "schema:validate": "node ../scripts/studio.mjs schema validate",
+    "documents:validate": "node ../scripts/studio.mjs documents validate"
   },
   "keywords": [
     "sanity"
@@ -26,7 +29,10 @@
     "@types/react": "^19.1",
     "eslint": "^9.28",
     "prettier": "^3.5",
-    "typescript": "^5.8"
+    "typescript": "^5.8",
+    "@portabletext/markdown": "^1.4.4",
+    "markdown-it": "^14.3.0",
+    "node-html-parser": "^7.1.0"
   },
   "prettier": {
     "semi": false,

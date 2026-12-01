@@ -1,0 +1,188 @@
+{
+  "projectId": "7yz81etf",
+  "dataset": "production",
+  "pages": [
+    {
+      "id": "13b0cda7-817c-4a1c-9362-40445cac96a2",
+      "slug": "elementary-teacher"
+    },
+    {
+      "id": "15163571-51d0-4552-b4d6-50c3460c68de",
+      "slug": "privacy-policy"
+    },
+    {
+      "id": "59cf46e4-6e6e-48fd-8c55-ce066fa4e4ba",
+      "slug": "homeroom-assistant-teacher"
+    },
+    {
+      "id": "81a81cc7-efe3-464d-a1bf-afc0b17626a7",
+      "slug": "curriculum"
+    },
+    {
+      "id": "df9ead09-356a-4a60-8926-de5ebbbd6eb6",
+      "slug": "home"
+    },
+    {
+      "id": "4a2963f6-a0c6-4f7a-ac5b-1ee0801dba78",
+      "slug": "admission-policy"
+    },
+    {
+      "id": "83aa8ffc-d7d6-4f23-a430-e96039e2a572",
+      "slug": "careers"
+    },
+    {
+      "id": "9dfb5dfb-4023-43f5-a31d-5c419062adbd",
+      "slug": "volunteer-form"
+    },
+    {
+      "id": "a087df19-9238-494a-a2e2-f817dffc64f1",
+      "slug": "blog"
+    },
+    {
+      "id": "b01c043b-5e8c-4ee1-a7bc-599ed51c4e00",
+      "slug": "calendar"
+    },
+    {
+      "id": "261f55d1-4a64-4d4c-a845-a4cb00c5ce46",
+      "slug": "fee-policy"
+    },
+    {
+      "id": "2e829aae-f206-41bf-a305-2c68d964883b",
+      "slug": "principal-message"
+    },
+    {
+      "id": "c81c1cf6-8557-494a-96e0-9246ffa3cb35",
+      "slug": "k-prep-program"
+    },
+    {
+      "id": "ef1d43f9-3948-46a7-b5aa-221543d991be",
+      "slug": "overview"
+    },
+    {
+      "id": "f71b775c-751a-4f70-a5bb-96f46dc5f2e5",
+      "slug": "donate"
+    },
+    {
+      "id": "0558333b-e682-400b-83be-e9d1bb69bb88",
+      "slug": "support-us"
+    },
+    {
+      "id": "2d7057f3-c0dc-49d3-95de-3f950e0fe531",
+      "slug": "front-desk-associate"
+    },
+    {
+      "id": "4631cd91-c508-48b9-bebb-f10c6d2d6186",
+      "slug": "contact"
+    },
+    {
+      "id": "7a84d930-fa50-4fe0-bf9a-b2c93b3f4cbb",
+      "slug": "preschool"
+    },
+    {
+      "id": "e034097b-9660-4961-91c1-1539ad09470b",
+      "slug": "gym-teacher"
+    },
+    {
+      "id": "29c6c9aa-73a7-43de-8325-d9ebbe8838ca",
+      "slug": "mqi-hifz-program"
+    },
+    {
+      "id": "53a9b048-bc32-40c3-b9dc-079a5959d5e7",
+      "slug": "middle-school-teacher"
+    },
+    {
+      "id": "8fc9ca7b-d277-41e6-95f9-6e3b9ce552e4",
+      "slug": "volunteeropportunities"
+    },
+    {
+      "id": "9ebf2dd0-923b-4fba-8199-ad94cdf9455a",
+      "slug": "french-teacher"
+    },
+    {
+      "id": "e41836ed-62e5-44c6-8223-de1adb086516",
+      "slug": "arabic-language-teacher"
+    },
+    {
+      "id": "1aeb4dc4-dc7a-49a4-9327-4fe46fe1af2a",
+      "slug": "kindergarten-teacher"
+    },
+    {
+      "id": "5d85840a-de74-4c59-b5ec-17cafb7931c1",
+      "slug": "english-language-arts-teacher"
+    },
+    {
+      "id": "7f6df2e2-1a12-4827-9094-03d641a5746e",
+      "slug": "quran-teacher"
+    },
+    {
+      "id": "a0dbf5c6-35ee-4f11-9c10-9168116f543e",
+      "slug": "speak-up-camp"
+    },
+    {
+      "id": "c07f7a3b-7250-42c2-85f7-2bf3e3c45018",
+      "slug": "online-admission"
+    },
+    {
+      "id": "042cfb99-e98c-4417-b13f-aacfda1fe583",
+      "slug": "book-school-tour"
+    },
+    {
+      "id": "1382b517-ce97-49a6-bcf1-1f3626675233",
+      "slug": "tarbiyah-summer-camp"
+    },
+    {
+      "id": "48c8fa11-371a-47a2-a0e6-409545fcfa60",
+      "slug": "preschool-registration"
+    },
+    {
+      "id": "73b03b81-b73e-4fdc-ab7c-32420b937fac",
+      "slug": "speak-up-camp-registration"
+    },
+    {
+      "id": "8d64ee2e-9443-4dce-9cce-b37ae790eaca",
+      "slug": "tarbiyah-summer-camp-registration"
+    },
+    {
+      "id": "05cd881e-cecb-4267-9823-9cd9cd90e391",
+      "slug": "open-house"
+    },
+    {
+      "id": "263f8911-5ede-4d1b-8516-763485253636",
+      "slug": "open-house-registration"
+    },
+    {
+      "id": "75b10fe1-3642-42df-9297-0f88c5970f01",
+      "slug": "computer-teacher"
+    },
+    {
+      "id": "e05b5b8a-180e-4340-8cea-b663d1d0a987",
+      "slug": "fall-winter-soccer-camp"
+    },
+    {
+      "id": "f49bebff-cfd0-440f-a1f0-f747031118d6",
+      "slug": "first-10-days-dhul-hijjah"
+    },
+    {
+      "id": "007d6edb-3f03-4227-9757-2f93646971d5",
+      "slug": "planning-in-islam-how-purpose-preparation-trust-shape-a-believers-life"
+    },
+    {
+      "id": "377adddf-5211-4c04-bfa8-f47173b7f4d2",
+      "slug": "when-children-feel-big-things-and-small-words-are-not-enough"
+    },
+    {
+      "id": "b867fac3-45bf-4644-9b4d-64174e3bd52b",
+      "slug": "programs"
+    },
+    {
+      "id": "d2fc64d1-60f8-4094-bb9c-f18c2154ce5b",
+      "slug": "the-power-of-duʿa-the-weapon-of-the-believer"
+    },
+    {
+      "id": "ebd9654f-3d0f-4d6e-91d7-d79f2f084735",
+      "slug": "the-small-moments-that-build-big-hearts"
+    }
+  ],
+  "matched": true,
+  "errors": []
+}

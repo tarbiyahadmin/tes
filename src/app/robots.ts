@@ -1,13 +1,9 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/brand";
-
-export default function robots(): MetadataRoute.Robots {
+import { getSchoolSettings } from "@/lib/school";
+export default async function robots(): Promise<MetadataRoute.Robots> {
+  const settings = await getSchoolSettings();
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: ["/thank-you", "/forms/"],
-    },
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: new URL("/sitemap.xml", settings.siteUrl).href,
   };
 }
